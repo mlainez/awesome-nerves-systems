@@ -23,6 +23,7 @@ Want to add something to the list? Just send a PR :smiley:
 | Google Nexus 5 | [m1dnight/nexus-5-nerves](https://pushin.eu/m1dnight/nexus-5-nerves) | 1.35.0 |
 | Samsung Galaxy Tab 3 7.0 | [m1dnight/nerves_system_galaxy_tab_3](https://pushin.eu/m1dnight/nerves_system_galaxy_tab_3) | 1.35.3 |
 | Samsung S20 (Exynos 990) | [m1dnight/nerves_system_samsung_x1s](https://github.com/m1dnight/nerves_system_samsung_x1s) | 1.35.3 |
+| Apple iPad (1st generation, iPad1,1) | [Spin42/nerves_system_ipad1_1](https://github.com/Spin42/nerves_system_ipad1_1) | 1.35.3 |
 
 ## Gaming consoles
 
