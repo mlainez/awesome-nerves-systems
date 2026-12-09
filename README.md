@@ -57,6 +57,7 @@ Want to add something to the list? Just send a PR :smiley:
 | Radxa ROCK 5T | [BadBeta/base_radxa_rock_5t_nerves_GPU_NPU_VPU](https://github.com/BadBeta/base_radxa_rock_5t_nerves_GPU_NPU_VPU) | 1.33.0 |
 | Orange Pi 5 Plus — mainline kernel | [lawik/nerves_system_orange_pi5_plus](https://github.com/lawik/nerves_system_orange_pi5_plus) | ~> 1.34 (locked to 1.34.1) |
 | Orange Pi 5 Plus — experimental Rockchip BSP kernel | [BadBeta/nerves_experimental_radxa_orange_pi_5_plus_frankenbuild](https://github.com/BadBeta/nerves_experimental_radxa_orange_pi_5_plus_frankenbuild) | 1.33.0 |
+| Seeed reComputer RK3576 Module Dev Kit | [bbangert/nerves_system_recomputer_rk3576](https://github.com/bbangert/nerves_system_recomputer_rk3576) | 1.35.5 |
 | LicheePi Zero | [x4lldux/nerves_system_licheepi_zero](https://github.com/x4lldux/nerves_system_licheepi_zero) | 1.19.0 |
 | FriendlyElec NanoPi NEO2 | [uptimedk/nerves_system_nanopi_neo2](https://github.com/uptimedk/nerves_system_nanopi_neo2) | 1.9.2 |
 | Sipeed Lichee Nano — 32 MB RAM, requires swap | [ConnorRigby/nerves_system_lichee_nano](https://github.com/ConnorRigby/nerves_system_lichee_nano) | 1.11.0 |
