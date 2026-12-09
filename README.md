@@ -57,6 +57,7 @@ Want to add something to the list? Just send a PR :smiley:
 | Radxa ROCK 5T | [BadBeta/base_radxa_rock_5t_nerves_GPU_NPU_VPU](https://github.com/BadBeta/base_radxa_rock_5t_nerves_GPU_NPU_VPU) | 1.33.0 |
 | Orange Pi 5 Plus — mainline kernel | [lawik/nerves_system_orange_pi5_plus](https://github.com/lawik/nerves_system_orange_pi5_plus) | ~> 1.34 (locked to 1.34.1) |
 | Orange Pi 5 Plus — experimental Rockchip BSP kernel | [BadBeta/nerves_experimental_radxa_orange_pi_5_plus_frankenbuild](https://github.com/BadBeta/nerves_experimental_radxa_orange_pi_5_plus_frankenbuild) | 1.33.0 |
+| Seeed reComputer RK3576 Module Dev Kit | [bbangert/nerves_system_recomputer_rk3576](https://github.com/bbangert/nerves_system_recomputer_rk3576) | 1.35.5 |
 | LicheePi Zero | [x4lldux/nerves_system_licheepi_zero](https://github.com/x4lldux/nerves_system_licheepi_zero) | 1.19.0 |
 | FriendlyElec NanoPi NEO2 | [uptimedk/nerves_system_nanopi_neo2](https://github.com/uptimedk/nerves_system_nanopi_neo2) | 1.9.2 |
 | Sipeed Lichee Nano — 32 MB RAM, requires swap | [ConnorRigby/nerves_system_lichee_nano](https://github.com/ConnorRigby/nerves_system_lichee_nano) | 1.11.0 |
@@ -81,6 +82,9 @@ Want to add something to the list? Just send a PR :smiley:
 | LEGO Mindstorms EV3 | [nerves-project-attic/nerves_system_ev3](https://github.com/nerves-project-attic/nerves_system_ev3) | 1.4.5 |
 | SONOFF NSPanel Pro 86 | [jmerriweather/nerves_system_nspanel86pw](https://github.com/jmerriweather/nerves_system_nspanel86pw) | 1.34.0 |
 | OpenWrt One router | [Hermanverschooten/nerves_system_openwrt_one](https://github.com/Hermanverschooten/nerves_system_openwrt_one) | 1.35.3 |
+| Ubiquiti UniFi Cloud Key Gen2 / Gen2 Plus (APQ8053) | [tomfarm/nerves_system_uck_g2](https://github.com/tomfarm/nerves_system_uck_g2) | 1.35.5 |
+| Zhihe UFI103S / UFI-001C 4G USB modem stick (MSM8916) | [hotspot/nerves_system_ufi001c](https://harton.dev/hotspot/nerves_system_ufi001c) | 1.36.0 |
+| Yiming UZ801 v3.0 4G USB modem stick (MSM8916) | [blackrez/nerves_system_uz801](https://github.com/blackrez/nerves_system_uz801) | ~> 1.35.4 (locked to 1.35.4) |
 | JSLinux browser emulator | [fhunleth/nerves_system_jslinux](https://github.com/fhunleth/nerves_system_jslinux) | 1.21.2 |
 | Yokogawa e-RT3 F3RP70 industrial controller | [pojiro/nerves_system_f3rp70](https://github.com/pojiro/nerves_system_f3rp70) | 1.20.3 |
 | ConeRGB Underglow3 LED controller | [ConnorRigby/nerves_system_underglow3](https://github.com/ConnorRigby/nerves_system_underglow3) | 1.27.0 |
