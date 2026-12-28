@@ -49,7 +49,7 @@ Want to add something to the list? Just send a PR :smiley:
 | M5Stack CoreMP135 | [masahiro-999/nerves_system_m5stack_core_mp135](https://github.com/masahiro-999/nerves_system_m5stack_core_mp135) | 1.29.3 |
 | EBAZ4205 mining controller / Zynq FPGA board | [masahiro-999/nerves_system_ebaz4205](https://github.com/masahiro-999/nerves_system_ebaz4205) | 1.28.3 |
 | AMD Kria KD240 | [zeam-vm/nerves_system_kd240](https://github.com/zeam-vm/nerves_system_kd240) | 1.29.0 |
-| AMD Kria KR260 | [b5g-ex/nerves_system_kr260](https://github.com/b5g-ex/nerves_system_kr260) | 1.20.6 |
+| AMD Kria KR260 | [b5g-ex/nerves_system_kr260](https://github.com/b5g-ex/nerves_system_kr260) | 1.36.1 |
 | Digilent Zybo Z7-10 | [zeam-vm/nerves_system_zybo_z7_10](https://github.com/zeam-vm/nerves_system_zybo_z7_10) | 1.25.2 |
 | Seeed ODYSSEY STM32MP157C | [b5g-ex/nerves_system_stm32mp157c_odyssey](https://github.com/b5g-ex/nerves_system_stm32mp157c_odyssey) | 1.20.3 |
 | STMicroelectronics STM32MP157F-DK2 | [tomazbracic/nerves_system_stm32mp157f_dk2](https://github.com/tomazbracic/nerves_system_stm32mp157f_dk2) | ~> 1.28 (locked to 1.33.4) |
@@ -86,5 +86,5 @@ Want to add something to the list? Just send a PR :smiley:
 | Zhihe UFI103S / UFI-001C 4G USB modem stick (MSM8916) | [hotspot/nerves_system_ufi001c](https://harton.dev/hotspot/nerves_system_ufi001c) | 1.36.0 |
 | Yiming UZ801 v3.0 4G USB modem stick (MSM8916) | [blackrez/nerves_system_uz801](https://github.com/blackrez/nerves_system_uz801) | ~> 1.35.4 (locked to 1.35.4) |
 | JSLinux browser emulator | [fhunleth/nerves_system_jslinux](https://github.com/fhunleth/nerves_system_jslinux) | 1.21.2 |
-| Yokogawa e-RT3 F3RP70 industrial controller | [pojiro/nerves_system_f3rp70](https://github.com/pojiro/nerves_system_f3rp70) | 1.20.3 |
+| Yokogawa e-RT3 F3RP70 industrial controller | [pojiro/nerves_system_f3rp70](https://github.com/pojiro/nerves_system_f3rp70) | 1.36.1 |
 | ConeRGB Underglow3 LED controller | [ConnorRigby/nerves_system_underglow3](https://github.com/ConnorRigby/nerves_system_underglow3) | 1.27.0 |
